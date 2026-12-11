@@ -100,7 +100,8 @@ const server = http.createServer(async (req, res) => {
       return res.end(JSON.stringify({ error: 'Too many attempts. Please try again after 15 minutes.' }));
     }
 
-    const proto = TRUST_PROXY && req.headers['x-forwarded-proto'] === 'https' ? 'https' : (req.socket.encrypted ? 'https' : 'http');
+    const fwdProto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+    const proto = TRUST_PROXY && fwdProto === 'https' ? 'https' : (req.socket.encrypted ? 'https' : 'http');
     const host = req.headers.host || `localhost:${PORT}`;
 
     const headers = new Headers();
