@@ -5,6 +5,15 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "dev": "node scripts/dev.mjs"
+    "dev": "node scripts/dev.mjs",
+    "start": "node server/prod.mjs",
+    "setup": "node server/setup.mjs",
+    "test:mysql": "node server/mysql-test/run.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.6"
+  },
+  "engines": {
+    "node": ">=22.5"
   }
 }
