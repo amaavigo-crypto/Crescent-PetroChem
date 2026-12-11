@@ -1,0 +1,497 @@
+{
+  "import_key": "initial-product-pages-v1",
+  "products": [
+    {
+      "id": "product-pp",
+      "legacy_key": "PP",
+      "slug": "polypropylene",
+      "name": "Polypropylene",
+      "short_code": "PP",
+      "tagline": "Versatility for everyday innovation.",
+      "description": "Explore polypropylene grades for film, fibre and moulding applications. Find a starting point for your requirement and connect with our team.",
+      "family_label": "HOMOPOLYMER \u00b7 RANDOM COPOLYMER \u00b7 IMPACT COPOLYMER",
+      "application_points": [
+        "Packaging films",
+        "Woven sacks & fibres",
+        "Furniture & housewares",
+        "Automotive & appliances"
+      ],
+      "tone": "pp",
+      "catalogue_url": "https://crescentpetrochem.in/pp",
+      "price_url": "https://crescentpetrochem.in/pricelistpp/1/",
+      "sort_order": 0,
+      "published": true,
+      "grades": [
+        {
+          "id": "grade-pp-001",
+          "grade_code": "H029SG",
+          "family": "Homopolymer",
+          "application": "BOPP film",
+          "sort_order": 0,
+          "published": true
+        },
+        {
+          "id": "grade-pp-002",
+          "grade_code": "H034SG",
+          "family": "Homopolymer",
+          "application": "Metallisable film",
+          "sort_order": 1,
+          "published": true
+        },
+        {
+          "id": "grade-pp-003",
+          "grade_code": "H080EY",
+          "family": "Homopolymer",
+          "application": "Packaging",
+          "sort_order": 2,
+          "published": true
+        },
+        {
+          "id": "grade-pp-004",
+          "grade_code": "H026SG",
+          "family": "Homopolymer",
+          "application": "Ropes & tapes",
+          "sort_order": 3,
+          "published": true
+        },
+        {
+          "id": "grade-pp-005",
+          "grade_code": "H030SG",
+          "family": "Homopolymer",
+          "application": "Woven sacks",
+          "sort_order": 4,
+          "published": true
+        },
+        {
+          "id": "grade-pp-006",
+          "grade_code": "H350EG",
+          "family": "Homopolymer",
+          "application": "Coating",
+          "sort_order": 5,
+          "published": true
+        },
+        {
+          "id": "grade-pp-007",
+          "grade_code": "AS160N",
+          "family": "Homopolymer",
+          "application": "Fibre",
+          "sort_order": 6,
+          "published": true
+        },
+        {
+          "id": "grade-pp-008",
+          "grade_code": "H350FG",
+          "family": "Homopolymer",
+          "application": "Nonwovens",
+          "sort_order": 7,
+          "published": true
+        },
+        {
+          "id": "grade-pp-009",
+          "grade_code": "H050MN",
+          "family": "Homopolymer",
+          "application": "Furniture",
+          "sort_order": 8,
+          "published": true
+        },
+        {
+          "id": "grade-pp-010",
+          "grade_code": "H200MA",
+          "family": "Homopolymer",
+          "application": "Containers",
+          "sort_order": 9,
+          "published": true
+        },
+        {
+          "id": "grade-pp-011",
+          "grade_code": "AER003N",
+          "family": "Random copolymer",
+          "application": "Pipes & fittings",
+          "sort_order": 10,
+          "published": true
+        },
+        {
+          "id": "grade-pp-012",
+          "grade_code": "SR20NC",
+          "family": "Random copolymer",
+          "application": "Bottles",
+          "sort_order": 11,
+          "published": true
+        },
+        {
+          "id": "grade-pp-013",
+          "grade_code": "R120MK",
+          "family": "Random copolymer",
+          "application": "Containers",
+          "sort_order": 12,
+          "published": true
+        },
+        {
+          "id": "grade-pp-014",
+          "grade_code": "MI3535",
+          "family": "Impact copolymer",
+          "application": "Caps & closures",
+          "sort_order": 13,
+          "published": true
+        },
+        {
+          "id": "grade-pp-015",
+          "grade_code": "C080MT",
+          "family": "Impact copolymer",
+          "application": "Automotive",
+          "sort_order": 14,
+          "published": true
+        },
+        {
+          "id": "grade-pp-016",
+          "grade_code": "C120MN",
+          "family": "Impact copolymer",
+          "application": "Pails & luggage",
+          "sort_order": 15,
+          "published": true
+        },
+        {
+          "id": "grade-pp-017",
+          "grade_code": "C320MN",
+          "family": "Impact copolymer",
+          "application": "Appliances",
+          "sort_order": 16,
+          "published": true
+        }
+      ]
+    },
+    {
+      "id": "product-pe",
+      "legacy_key": "PE",
+      "slug": "polyethylene",
+      "name": "Polyethylene",
+      "short_code": "PE",
+      "tagline": "A broad portfolio. A world of applications.",
+      "description": "Discover LDPE, LLDPE and HDPE grades across film, pipe, container and moulding applications. Explore the selection below to discuss your material needs.",
+      "family_label": "LOW DENSITY \u00b7 LINEAR LOW DENSITY \u00b7 HIGH DENSITY",
+      "application_points": [
+        "Flexible films & lamination",
+        "Pipes & ducts",
+        "Containers & housewares",
+        "Water & storage tanks"
+      ],
+      "tone": "pe",
+      "catalogue_url": "https://crescentpetrochem.in/pe",
+      "price_url": "https://crescentpetrochem.in/pricelistpe/1/",
+      "sort_order": 1,
+      "published": true,
+      "grades": [
+        {
+          "id": "grade-pe-001",
+          "grade_code": "22FA002",
+          "family": "LDPE",
+          "application": "Greenhouse film",
+          "sort_order": 0,
+          "published": true
+        },
+        {
+          "id": "grade-pe-002",
+          "grade_code": "1005FY20",
+          "family": "LDPE",
+          "application": "Liquid packaging",
+          "sort_order": 1,
+          "published": true
+        },
+        {
+          "id": "grade-pe-003",
+          "grade_code": "1020FA20",
+          "family": "LDPE",
+          "application": "Lamination",
+          "sort_order": 2,
+          "published": true
+        },
+        {
+          "id": "grade-pe-004",
+          "grade_code": "24FS040",
+          "family": "LDPE",
+          "application": "Film",
+          "sort_order": 3,
+          "published": true
+        },
+        {
+          "id": "grade-pe-005",
+          "grade_code": "1070LA17",
+          "family": "LDPE",
+          "application": "Coating",
+          "sort_order": 4,
+          "published": true
+        },
+        {
+          "id": "grade-pe-006",
+          "grade_code": "16MA400",
+          "family": "LDPE",
+          "application": "Masterbatches",
+          "sort_order": 5,
+          "published": true
+        },
+        {
+          "id": "grade-pe-007",
+          "grade_code": "E52009",
+          "family": "HDPE",
+          "application": "Woven sacks",
+          "sort_order": 6,
+          "published": true
+        },
+        {
+          "id": "grade-pe-008",
+          "grade_code": "46GP003",
+          "family": "HDPE",
+          "application": "Pressure pipes",
+          "sort_order": 7,
+          "published": true
+        },
+        {
+          "id": "grade-pe-009",
+          "grade_code": "45GP004",
+          "family": "HDPE",
+          "application": "Pressure pipes",
+          "sort_order": 8,
+          "published": true
+        },
+        {
+          "id": "grade-pe-010",
+          "grade_code": "46GP009UV",
+          "family": "HDPE",
+          "application": "Telecom ducts",
+          "sort_order": 9,
+          "published": true
+        },
+        {
+          "id": "grade-pe-011",
+          "grade_code": "M60075",
+          "family": "HDPE",
+          "application": "Crates",
+          "sort_order": 10,
+          "published": true
+        },
+        {
+          "id": "grade-pe-012",
+          "grade_code": "54GB012",
+          "family": "HDPE",
+          "application": "Containers",
+          "sort_order": 11,
+          "published": true
+        },
+        {
+          "id": "grade-pe-013",
+          "grade_code": "O19010",
+          "family": "LLDPE",
+          "application": "Heavy-duty film",
+          "sort_order": 12,
+          "published": true
+        },
+        {
+          "id": "grade-pe-014",
+          "grade_code": "F19010",
+          "family": "LLDPE",
+          "application": "Blown film",
+          "sort_order": 13,
+          "published": true
+        },
+        {
+          "id": "grade-pe-015",
+          "grade_code": "E24065",
+          "family": "LLDPE",
+          "application": "Coating blends",
+          "sort_order": 14,
+          "published": true
+        },
+        {
+          "id": "grade-pe-016",
+          "grade_code": "M24300",
+          "family": "LLDPE",
+          "application": "Lids",
+          "sort_order": 15,
+          "published": true
+        },
+        {
+          "id": "grade-pe-017",
+          "grade_code": "O35042",
+          "family": "LLDPE",
+          "application": "Chemical tanks",
+          "sort_order": 16,
+          "published": true
+        },
+        {
+          "id": "grade-pe-018",
+          "grade_code": "LL36RA045UV",
+          "family": "LLDPE",
+          "application": "Water tanks",
+          "sort_order": 17,
+          "published": true
+        }
+      ]
+    },
+    {
+      "id": "product-pvc",
+      "legacy_key": "PVC",
+      "slug": "polyvinyl-chloride",
+      "name": "Polyvinyl Chloride",
+      "short_code": "PVC",
+      "tagline": "Materials for enduring applications.",
+      "description": "Explore PVC grades for infrastructure, packaging and flexible compounds. Discuss your processing and application requirements with our team.",
+      "family_label": "PVC / RIGID & FLEXIBLE APPLICATIONS",
+      "application_points": [
+        "Pipes & fittings",
+        "Doors & window profiles",
+        "Films & bottles",
+        "Cable & flexible compounds"
+      ],
+      "tone": "pvc",
+      "catalogue_url": "https://crescentpetrochem.in/pvc",
+      "price_url": "https://crescentpetrochem.in/pricelistpvc/1/",
+      "sort_order": 2,
+      "published": true,
+      "grades": [
+        {
+          "id": "grade-pvc-001",
+          "grade_code": "60-11",
+          "family": "PVC",
+          "application": "Blister film & bottles",
+          "sort_order": 0,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-002",
+          "grade_code": "60GER01",
+          "family": "PVC",
+          "application": "Blister film & bottles",
+          "sort_order": 1,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-003",
+          "grade_code": "67-01",
+          "family": "PVC",
+          "application": "Pipes & profiles",
+          "sort_order": 2,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-004",
+          "grade_code": "67BER01",
+          "family": "PVC",
+          "application": "Pipes & flooring",
+          "sort_order": 3,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-005",
+          "grade_code": "67GEF01",
+          "family": "PVC",
+          "application": "Cable & flexible compounds",
+          "sort_order": 4,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-006",
+          "grade_code": "67GER01",
+          "family": "PVC",
+          "application": "Pipes & profiles",
+          "sort_order": 5,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-007",
+          "grade_code": "57-11",
+          "family": "PVC",
+          "application": "Blister film & bottles",
+          "sort_order": 6,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-008",
+          "grade_code": "57-01",
+          "family": "PVC",
+          "application": "Fittings & foam board",
+          "sort_order": 7,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-009",
+          "grade_code": "57GMR01",
+          "family": "PVC",
+          "application": "Fittings & foam board",
+          "sort_order": 8,
+          "published": true
+        },
+        {
+          "id": "grade-pvc-010",
+          "grade_code": "57GER01",
+          "family": "PVC",
+          "application": "Blister film & bottles",
+          "sort_order": 9,
+          "published": true
+        }
+      ]
+    },
+    {
+      "id": "product-elastomers",
+      "legacy_key": "ELASTOMERS",
+      "slug": "elastomers",
+      "name": "Elastomers",
+      "short_code": "PBR / SBR",
+      "tagline": "Flexibility. Resilience. Performance.",
+      "description": "Explore PBR and SBR grades for rubber applications. Share your grade, quantity and delivery requirements with our team.",
+      "family_label": "POLYBUTADIENE RUBBER \u00b7 STYRENE BUTADIENE RUBBER",
+      "application_points": [
+        "Tyres",
+        "Conveyor belts",
+        "Footwear",
+        "Hoses & rubber goods"
+      ],
+      "tone": "rubber",
+      "catalogue_url": "https://crescentpetrochem.in/elastomer",
+      "price_url": "https://crescentpetrochem.in/pricelistelastomer/1/",
+      "sort_order": 3,
+      "published": true,
+      "grades": [
+        {
+          "id": "grade-elastomers-001",
+          "grade_code": "PBR 1220",
+          "family": "PBR",
+          "application": "Tyres & conveyor belts",
+          "sort_order": 0,
+          "published": true
+        },
+        {
+          "id": "grade-elastomers-002",
+          "grade_code": "PBR 01",
+          "family": "PBR",
+          "application": "Tyres & conveyor belts",
+          "sort_order": 1,
+          "published": true
+        },
+        {
+          "id": "grade-elastomers-003",
+          "grade_code": "SBR 1502",
+          "family": "SBR",
+          "application": "Tyres, footwear & rubber goods",
+          "sort_order": 2,
+          "published": true
+        },
+        {
+          "id": "grade-elastomers-004",
+          "grade_code": "SBR 1712",
+          "family": "SBR",
+          "application": "Tyres, belts, hoses & rubber goods",
+          "sort_order": 3,
+          "published": true
+        },
+        {
+          "id": "grade-elastomers-005",
+          "grade_code": "SBR 1723",
+          "family": "SBR",
+          "application": "Tyres, belts, hoses & rubber goods",
+          "sort_order": 4,
+          "published": true
+        }
+      ]
+    }
+  ]
+}

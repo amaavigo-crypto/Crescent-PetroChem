@@ -1,0 +1,684 @@
+{
+  "pages": {
+    "about.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "admin/index.html": {
+      "css": [
+        "/admin/admin.css"
+      ],
+      "js": [
+        "/admin/admin.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": []
+    },
+    "elastomers.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "index.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "industries.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "polyethylene.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "polypropylene.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    "polyvinyl-chloride.html": {
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "inline_style_attributes": 0,
+      "style_blocks": 0,
+      "images": [
+        {
+          "src": "assets/logo.png",
+          "alt": "Crescent PetroChem",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ]
+    }
+  },
+  "stylesheets": {
+    "admin/admin.css": {
+      "bytes": 17024,
+      "rule_blocks": 249,
+      "media_queries": {
+        "(max-width:1050px)": 1,
+        "(max-width:700px)": 3,
+        "(prefers-reduced-motion:reduce)": 1,
+        "(max-width:900px)": 1,
+        "(max-width:650px)": 1
+      },
+      "repeated_selector_contexts": [],
+      "colors": {
+        "#173347": 1,
+        "#102b41": 1,
+        "#e77b47": 1,
+        "#596c7a": 1,
+        "#dce3e7": 1,
+        "#f3f6f8": 1,
+        "#c46a34": 2,
+        "#a14b27": 1,
+        "#132e42": 1,
+        "#f09262": 1,
+        "#bccbd5": 2,
+        "#eef3f6": 1,
+        "#b8c6cf": 4,
+        "#fff": 2,
+        "#f0f4f6": 1,
+        "#526574": 1,
+        "#38596d": 1,
+        "#fff0eb": 1,
+        "#823b23": 1,
+        "#e6c4b4": 1,
+        "#e7f3ed": 3,
+        "#236044": 1,
+        "#b2d4c0": 1,
+        "#ffffff12": 1,
+        "#ffffff03": 1,
+        "#edb393": 1,
+        "#c0d0db": 1,
+        "#9fb5c4": 1,
+        "#d0dce5": 1,
+        "#8ea8ba": 1,
+        "#c6d6e1": 1,
+        "#29485e": 1,
+        "#91a9ba": 1,
+        "#e8eff3": 1,
+        "#d6e1e8": 1,
+        "#edf2f5": 1,
+        "#456173": 1,
+        "#2b664a": 1,
+        "#f3e9e5": 1,
+        "#8e4d39": 1,
+        "#fff3dc": 1,
+        "#805b16": 3,
+        "#fff1d4": 1,
+        "#74531d": 1,
+        "#0003": 1,
+        "#102b41b8": 1,
+        "#985027": 1,
+        "#d4e0e7": 1,
+        "#eaf1f5": 1,
+        "#eaf0f4": 1,
+        "#c5d2da": 1,
+        "#fff1d8": 2,
+        "#e7e9eb": 1,
+        "#5a6065": 1,
+        "#416176": 1,
+        "#e7effa": 1,
+        "#245784": 1,
+        "#276047": 1,
+        "#496474": 1,
+        "#f1f5f7": 1,
+        "#214356": 1,
+        "#214e6b": 1
+      },
+      "font_sizes": {
+        "1.8rem": 4,
+        "1.15rem": 1,
+        ".85rem": 13,
+        ".8rem": 12,
+        "1.75rem": 1,
+        "1rem": 3,
+        ".95rem": 8,
+        ".9rem": 15,
+        "clamp(2.4rem,4vw,4rem)": 1,
+        ".75rem": 4,
+        "2.2rem": 1,
+        "1.6rem": 4,
+        "1.9rem": 2,
+        "2.6rem": 1,
+        "1.5rem": 2,
+        "2.3rem": 1,
+        "1.3rem": 1,
+        "1.45rem": 1,
+        "1.55rem": 1,
+        "2rem": 1,
+        "1.35rem": 1,
+        ".7rem": 1,
+        "1.1rem": 1,
+        "14px": 2
+      },
+      "important_count": 2
+    },
+    "price-updates.css": {
+      "bytes": 3470,
+      "rule_blocks": 46,
+      "media_queries": {
+        "(max-width:650px)": 2
+      },
+      "repeated_selector_contexts": [
+        {
+          "scope": "base",
+          "selector": ".price-upload-card h3",
+          "count": 2
+        }
+      ],
+      "colors": {
+        "#eef2f5": 1,
+        "#d8e0e6": 1,
+        "#bac6d0": 1,
+        "#163044": 1,
+        "#243e50": 1,
+        "#4b6170": 1,
+        "#d5dee5": 3,
+        "#f17445": 1,
+        "#415b6c": 2,
+        "#566b77": 1,
+        "#edf3f6": 1,
+        "#213d50": 1,
+        "#f0f4f6": 1,
+        "#254858": 1,
+        "#173247": 1,
+        "#102a3cbb": 1,
+        "#496172": 1
+      },
+      "font_sizes": {
+        "14px": 6,
+        "24px": 1,
+        "13px": 1,
+        "30px": 2,
+        "16px": 1,
+        "clamp(28px,3.3vw,42px)": 1
+      },
+      "important_count": 0
+    },
+    "styles.css": {
+      "bytes": 36397,
+      "rule_blocks": 551,
+      "media_queries": {
+        "(min-width:1500px)": 1,
+        "(max-width:1050px)": 4,
+        "(max-width:760px)": 5,
+        "(prefers-reduced-motion:reduce)": 1,
+        "(max-width:650px)": 1
+      },
+      "repeated_selector_contexts": [
+        {
+          "scope": "base",
+          "selector": ".product-tabs .wrap",
+          "count": 2
+        },
+        {
+          "scope": "base",
+          "selector": ".grade-table",
+          "count": 2
+        },
+        {
+          "scope": "base",
+          "selector": ".grade-table tbody th",
+          "count": 2
+        },
+        {
+          "scope": "base",
+          "selector": ".grade-table td:nth-child(3)",
+          "count": 2
+        },
+        {
+          "scope": "base / @media(max-width:760px)",
+          "selector": ".product-tabs .wrap",
+          "count": 2
+        },
+        {
+          "scope": "base / @media(max-width:760px)",
+          "selector": ".grade-table",
+          "count": 2
+        }
+      ],
+      "colors": {
+        "#102b41": 4,
+        "#182e3e": 1,
+        "#64717b": 4,
+        "#e77b47": 3,
+        "#f7f7f3": 2,
+        "#dce1e2": 1,
+        "#d4dce2": 1,
+        "#fff": 11,
+        "#e8e9e8": 1,
+        "#c65e2c": 1,
+        "#142c3e": 1,
+        "#f29566": 1,
+        "#a14b27": 4,
+        "#e7c1a9": 1,
+        "#d0d8df": 1,
+        "#7f8a92": 1,
+        "#ffffff29": 1,
+        "#bcc9d3": 1,
+        "#ffffff50": 1,
+        "#e1e6e7": 1,
+        "#f7f8f8": 1,
+        "#9daeb7": 1,
+        "#e8f1f4": 1,
+        "#78909c": 1,
+        "#70828d3b": 4,
+        "#bac7cd80": 1,
+        "#d9e3e52e": 1,
+        "#d9e3e51a": 1,
+        "#b6c4a7": 1,
+        "#e9efdf": 1,
+        "#8c9f7d": 1,
+        "#e6d2bd": 1,
+        "#fff4e4": 1,
+        "#bea68d": 1,
+        "#5f6a70": 1,
+        "#a8b2b8": 1,
+        "#3e4d56": 1,
+        "#dce2e4": 1,
+        "#b8c1c6": 1,
+        "#18384b": 1,
+        "#ffffff1a": 1,
+        "#ffffff05": 1,
+        "#ffffff04": 1,
+        "#ffffff30": 1,
+        "#eaaa84": 1,
+        "#adbdc8": 1,
+        "#b96b43": 1,
+        "#8f9aa1": 1,
+        "#a77354": 1,
+        "#eef2f3": 3,
+        "#cbd4d9": 1,
+        "#a54e27": 1,
+        "#485d6b": 1,
+        "#cbd2d6": 1,
+        "#7b4b26": 1,
+        "#102a3d": 1,
+        "#bfccd5": 1,
+        "#98adbc": 1,
+        "#ffffff20": 1,
+        "#91a4b3": 1,
+        "#0005": 1,
+        "#0a213bc9": 1,
+        "#0001": 1,
+        "#071a2ae8": 1,
+        "#071a2a66": 1,
+        "#b2542d": 3,
+        "#ffffff13": 1,
+        "#ffffff03": 1,
+        "#ffffff02": 1,
+        "#acbdc8": 1,
+        "#e7b798": 1,
+        "#ffffff26": 1,
+        "#c7d3db": 1,
+        "#db9a73": 1,
+        "#a0532e": 1,
+        "#f6f7f4": 2,
+        "#bac7cd": 1,
+        "#cb784e": 1,
+        "#17364a": 2,
+        "#ddab8b": 1,
+        "#e6a782": 2,
+        "#afc0cb": 1,
+        "#c5cfd4": 2,
+        "#9a542f": 1,
+        "#b87d58": 1,
+        "#e0ded5": 1,
+        "#fbfaf6": 1,
+        "#b68a4e": 1,
+        "#8d6b40": 1,
+        "#e9eee9": 2,
+        "#132c4020": 1,
+        "#edf0f1": 1,
+        "#f6f4ed": 1,
+        "#ad5229": 1,
+        "#f1f4f5": 1,
+        "#657783": 1,
+        "#647681": 1,
+        "#e3eaee": 1,
+        "#d9e2e7": 1,
+        "#ffffff25": 1,
+        "#ffffff16": 1,
+        "#62747f": 1,
+        "#f2f4ef": 1,
+        "#e4eadd": 1,
+        "#d5decf": 1,
+        "#f7f4ef": 1,
+        "#efe5d9": 1,
+        "#e3d8ca": 1,
+        "#f0f1f2": 1,
+        "#dce1e4": 1,
+        "#7a8993": 1,
+        "#b16d45": 1,
+        "#f5f6f3": 1,
+        "#8e4b29": 1,
+        "#e5e8e9": 1,
+        "#faf9f5": 1,
+        "#984e29": 1,
+        "#d7e0e4": 1,
+        "#f4f7f8": 1,
+        "#f9faf8": 2,
+        "#975735": 1,
+        "#a35b35": 1,
+        "#f7f8f7": 1,
+        "#e6b494": 1,
+        "#bdccd6": 1,
+        "#c99878": 1,
+        "#ffffff2b": 2,
+        "#b58b70": 1,
+        "#dc9b74": 1,
+        "#ecb38e": 1,
+        "#8d5739": 1,
+        "#e4e8e6": 1,
+        "#f5f7f5": 1,
+        "#d3ddd8": 1,
+        "#426659": 1,
+        "#f4eee8": 1,
+        "#e4d8ce": 1,
+        "#98613e": 1,
+        "#647780": 1,
+        "#b07854": 1,
+        "#677a85": 1,
+        "#e7ebea": 1,
+        "#925736": 1,
+        "#aa6c47": 1,
+        "#894723": 1,
+        "#246044": 1,
+        "#edf6f0": 1,
+        "#bfd8c8": 1,
+        "#6d7a83": 1,
+        "#102b41bb": 1
+      },
+      "font_sizes": {
+        "15px": 5,
+        "11px": 22,
+        "23px": 1,
+        "12px": 23,
+        "13px": 25,
+        "10px": 17,
+        "clamp(40px,4.7vw,70px)": 1,
+        "16px": 17,
+        "8px": 26,
+        "18px": 6,
+        "17px": 3,
+        "33px": 1,
+        "clamp(29px,3vw,42px)": 1,
+        "68px": 1,
+        "61px": 2,
+        "43px": 3,
+        "9px": 14,
+        "25px": 1,
+        "110px": 1,
+        "22px": 3,
+        "28px": 3,
+        "7px": 8,
+        "14px": 16,
+        "20px": 2,
+        "46px": 1,
+        "6px": 2,
+        "27px": 2,
+        "32px": 3,
+        "90px": 1,
+        "clamp(40px,4.7vw,64px)": 1,
+        "38px": 1,
+        "36px": 1,
+        "65px": 1,
+        "37px": 1,
+        "29px": 1,
+        "41px": 1,
+        "31px": 1,
+        "52px": 1,
+        "56px": 1,
+        "120px": 1,
+        "62px": 2,
+        "30px": 4,
+        "100px": 1,
+        "45px": 1,
+        "40px": 1,
+        "19px": 2,
+        "85px": 1,
+        "48px": 1,
+        "34px": 1,
+        "49px": 1,
+        "inherit": 1,
+        "24px": 1
+      },
+      "important_count": 2
+    }
+  },
+  "public_javascript": [
+    "admin/admin.js",
+    "annual-reports.js",
+    "price-updates.js",
+    "script.js"
+  ],
+  "cross_stylesheet_shared_selectors": [
+    {
+      "selector": ":root",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "*",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "body",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "button,a",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "button",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "a",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "h1,h2,h3,p",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "h1,h2,h3",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "h2",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": ".eyebrow",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "label",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "dialog",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "dialog::backdrop",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": ".text-button",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    },
+    {
+      "selector": "textarea",
+      "files": [
+        "admin/admin.css",
+        "styles.css"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/hero.png",
+      "bytes": 2524312,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "assets/logo.png",
+      "bytes": 7430,
+      "format_note": "Extension is PNG but file signature is not PNG; verify file type and response MIME."
+    }
+  ],
+  "limitations": [
+    "Source inventory only, not a full browser or computed-style audit.",
+    "Repeated media queries/selectors can be intentional; no unused-code conclusion is inferred from repetition."
+  ],
+  "static_link_check": {
+    "missing_local_targets": [],
+    "external_host_reference_counts": {
+      "crescentpetrochem.in": 12
+    },
+    "note": "Static source references only; dynamic templates are tested separately. No external-link response certification."
+  }
+}

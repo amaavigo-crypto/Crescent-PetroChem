@@ -1,0 +1,982 @@
+{
+  "admin_users": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "username",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "display_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "email",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 254
+    },
+    {
+      "name": "role",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 16
+    },
+    {
+      "name": "password_hash",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "active",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "must_change",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "last_login",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "admin_sessions": [
+    {
+      "name": "token_hash",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "user_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "platform_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "csrf",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "expires_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "admin_auth_limits": [
+    {
+      "name": "key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "attempts",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "window_start",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "admin_audit": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "actor_id",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "actor_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "action",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "target",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "catalog_products": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "legacy_key",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "slug",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 80
+    },
+    {
+      "name": "name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "short_code",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 24
+    },
+    {
+      "name": "tagline",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 200
+    },
+    {
+      "name": "description",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "family_label",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 250
+    },
+    {
+      "name": "application_points",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "tone",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 16
+    },
+    {
+      "name": "catalogue_url",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 1000
+    },
+    {
+      "name": "price_url",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 1000
+    },
+    {
+      "name": "sort_order",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "published",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "archived_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "catalog_grades": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "product_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "grade_code",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "family",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "application",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "sort_order",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "published",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "archived_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "pdf_key",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 512
+    },
+    {
+      "name": "pdf_name",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 160
+    },
+    {
+      "name": "pdf_size",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "pdf_uploaded_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "catalog_imports": [
+    {
+      "name": "import_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 191
+    },
+    {
+      "name": "applied_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "website_enquiries": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "reference",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 32
+    },
+    {
+      "name": "request_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 36
+    },
+    {
+      "name": "request_fingerprint",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "company",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "email",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 254
+    },
+    {
+      "name": "product_id",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "product_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "grade_id",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "grade_code",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "industry",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 80
+    },
+    {
+      "name": "message",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "source_page",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 500
+    },
+    {
+      "name": "status",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 20
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_by",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    }
+  ],
+  "enquiry_rate_limits": [
+    {
+      "name": "key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "count",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "window_start",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "price_updates": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "product_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "title",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "effective_date",
+      "nullable": false,
+      "kind": "date",
+      "max_length": null
+    },
+    {
+      "name": "notes",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "file_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 512
+    },
+    {
+      "name": "file_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 160
+    },
+    {
+      "name": "file_type",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "file_size",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "published",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "archived_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "uploaded_by",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    }
+  ],
+  "price_downloads": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "request_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 36
+    },
+    {
+      "name": "request_fingerprint",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "grant_hash",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "visitor_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "expires_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "price_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "product_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "product_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "title",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "effective_date",
+      "nullable": false,
+      "kind": "date",
+      "max_length": null
+    },
+    {
+      "name": "file_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 160
+    },
+    {
+      "name": "mobile",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 16
+    },
+    {
+      "name": "source_page",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 500
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "served_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "price_download_limits": [
+    {
+      "name": "key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "count",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "window_start",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "annual_reports": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "financial_year",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 9
+    },
+    {
+      "name": "title",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "current_file_id",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "published",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "archived_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "annual_report_files": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "report_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "file_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 512
+    },
+    {
+      "name": "file_name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 160
+    },
+    {
+      "name": "file_size",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "sha256",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "uploaded_by",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ],
+  "annual_report_requests": [
+    {
+      "name": "id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "reference",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 32
+    },
+    {
+      "name": "request_key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 36
+    },
+    {
+      "name": "request_fingerprint",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "report_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "file_id",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 100
+    },
+    {
+      "name": "financial_year",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 9
+    },
+    {
+      "name": "report_title",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 180
+    },
+    {
+      "name": "name",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "company",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 255
+    },
+    {
+      "name": "email",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 254
+    },
+    {
+      "name": "mobile",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 16
+    },
+    {
+      "name": "source_page",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 500
+    },
+    {
+      "name": "draft_subject",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 180
+    },
+    {
+      "name": "draft_body",
+      "nullable": false,
+      "kind": "string",
+      "max_length": null
+    },
+    {
+      "name": "status",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 20
+    },
+    {
+      "name": "revision",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "prepared_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "sent_at",
+      "nullable": true,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "created_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_at",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "updated_by",
+      "nullable": true,
+      "kind": "string",
+      "max_length": 100
+    }
+  ],
+  "annual_report_limits": [
+    {
+      "name": "key",
+      "nullable": false,
+      "kind": "string",
+      "max_length": 64
+    },
+    {
+      "name": "count",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    },
+    {
+      "name": "window_start",
+      "nullable": false,
+      "kind": "integer",
+      "max_length": null
+    }
+  ]
+}
